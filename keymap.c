@@ -54,7 +54,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   KC_EXLM, KC_AT,   KC_HASH, KC_DLR,  KC_PERC, I,I, KC_CIRC, KC_AMPR, KC_ASTR, KC_LPRN, KC_RPRN,
   _______, KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, I,I, KC_BSLS, KC_UNDS, KC_PLUS, KC_LCBR, KC_RCBR,
   _______, _______, _______, _______, _______, I,I, _______, _______, KC_INS,  KC_HOME, KC_END,
-  _______, _______, _______, KC_BTN3, _______, I,I, _______, KC_ESC,  _______, _______, _______
+  _______, _______, _______, MS_BTN3, _______, I,I, _______, KC_ESC,  _______, _______, _______
 ),
 
 [_RAISE] = LAYOUT_planck_grid(
